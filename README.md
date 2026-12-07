@@ -1,7 +1,4 @@
 ## Hi, I'm Bruno Hashimoto
-<p align="center">
-  <img id="top-langs" src="https://github-readme-stats.vercel.app/api/top-langs?username=bhashimoto&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" />  
-</p>
 
 
 <!--
